@@ -113,7 +113,7 @@ public class IrisApi {
 
     public static JSONObject getFacilitatorBalance(String bankAccountId, Config configOptions) throws MidtransError {
         return new JSONObject((String) APIHttpClient.request(APIHttpClient.GET,
-                configOptions.getIrisApiURL() + "bank_account/" + Optional.ofNullable(bankAccountId).orElse("null") + "/balance" + Optional.ofNullable(bankAccountId).orElse("null"),
+                configOptions.getIrisApiURL() + "bank_accounts/" + Optional.ofNullable(bankAccountId).orElse("null") + "/balance",
                 configOptions,
                 null));
     }
